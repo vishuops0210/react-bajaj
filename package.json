@@ -1,0 +1,10 @@
+{
+  "name": "demo-react-app",
+  "version": "1.0.0",
+  "description": "Dummy React app for CI/CD testing",
+  "scripts": {
+    "build": "mkdir -p build && echo '<h1>Hello from Bajaj Capital React Demo!</h1>' > build/index.html"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
